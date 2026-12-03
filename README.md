@@ -1,5 +1,9 @@
 # FreeCAD Developer Meetings
 
+** NOTE: Archived, meeting minutes and agendas from November 2026 and onward are in https://github.com/FreeCAD/Meetings/blob/main/meetings/developers **
+
+---
+
 Minutes and agendas for regular meetings of the FreeCAD developer community. Regular meetings are
 held on the first Sunday and third Saturday of each month. See https://freecad.org/events.php for
 the dates and times in your local timezone.
